@@ -1,0 +1,6 @@
+{
+  "name": "Cryptals",
+  "description": "Unified dashboard hub syncs with Cryptals Forecast Telegram ecosystem providing premium analytics, crypto alerts management, and airdrops.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
